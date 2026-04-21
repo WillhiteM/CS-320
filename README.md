@@ -1,1 +1,9 @@
-# CS-320
+Portfolio Reflection
+
+This course helped me understand how important testing really is for making sure software actually works and is secure. To make sure my code is functional, I test it based on the requirements and check that it works with normal inputs. I also test edge cases and invalid inputs to see how the program handles errors. In this course, I used unit tests to check my contact service and make sure everything worked the way it was supposed to. This showed me that good testing is not just about making sure the program runs, but also making sure it does not break when something unexpected happens.
+
+When it comes to interpreting user needs, I focus on the requirements because that is where those needs are clearly defined. The requirements tell me what the program should do, what limits it should have, and how it should behave. In the contact service project, I used the requirements to guide both my code and my tests. For example, I made sure fields like ID and name followed the rules given, and I tested those limits directly. This helped me connect what the user needs to how the program actually works.
+
+When I design software, I try to keep things simple and organized. I break the problem into smaller parts and make sure each part has a clear purpose. I also think about testing while I design, because it makes it easier to check my work later. Instead of just focusing on getting the program to work, I try to make sure the code is readable and easy to maintain. This course helped me realize that design and testing go together, and both are important for building good software.
+
+Overall, these projects show how I have improved my skills in testing and software development. The contact service files show that I can build and test a working program, and the reflection report shows how I think about testing and quality. This is something I can build on as I keep learning and working toward a career in software development.# CS-320
